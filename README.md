@@ -10,7 +10,7 @@
 <p align="center">
   <a href="#quick-start">快速开始</a> ·
   <a href="#five-voices">五种话术</a> ·
-  <a href="#inspiration">灵感原图</a> ·
+  <a href="#inspiration">话术参考</a> ·
   <a href="#updates">后续 Update</a> ·
   <a href="SKILL.md">Skill 说明</a>
 </p>
@@ -82,14 +82,14 @@ git clone https://github.com/titanwings/BIG-PR-TIME.git "$HOME/.claude/skills/bi
 借鉴它的叙述节奏：**打招呼 → 讲问题 → 讲工作 → 谈展望 → release 与互动邀请**。
 
 <p align="center">
-  <a href="assets/pr-inspiration.jpg">
-    <img src="assets/pr-inspiration.jpg" alt="中文科研宣传话术参考截图，包含四个 emoji 工作段落与文末论文、项目、代码和 HF Papers 入口" width="460" />
+  <a href="assets/pr-inspiration.png">
+    <img src="assets/pr-inspiration.png" alt="中文科研宣传话术参考截图，包含四个 emoji 工作段落与文末论文、项目、代码和 HF Papers 入口" width="460" />
   </a>
   <br />
-  <sub>话术与排版参考 · 原图保留署名 · 点击查看大图</sub>
+  <sub>话术与排版参考 · 正文截图 · 点击查看大图</sub>
 </p>
 
-截图为参考素材，图中署名为 **@GenAI_is_real**，并非本 Skill 的生成结果。我们沿用其中的四个正文小标，将内容抽象为适用于不同研究方向的写作结构：
+截图为参考素材，并非本 Skill 的生成结果。我们沿用其中的四个正文小标，将内容抽象为适用于不同研究方向的写作结构：
 
 | 📦 | 📊 | 🔄 | 🚀 |
 | :--- | :--- | :--- | :--- |
@@ -163,7 +163,7 @@ BIG-PR-TIME/
 ├── agents/openai.yaml          # Codex 展示名称与默认提示
 ├── assets/
 │   ├── banner.svg              # 项目横幅
-│   └── pr-inspiration.jpg      # 原始参考截图
+│   └── pr-inspiration.png      # 正文参考截图
 └── references/
     ├── templates.md            # 五种完整话术
     └── paper-links.md          # 来源、链接与发布状态核实
