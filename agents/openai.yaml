@@ -1,0 +1,4 @@
+interface:
+  display_name: "BIG-PR-TIME · 大 PR 时代"
+  short_description: "读懂论文、核实资源链接，生成新工作宣传与后续进展的中文 PR 文案"
+  default_prompt: "使用 $big-pr-time 阅读这篇论文，核实 Paper、Project Page、GitHub 和 HF Papers 链接，生成一段中文科研宣传文案。"
