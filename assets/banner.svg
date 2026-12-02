@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="title desc">
+  <title id="title">BIG-PR-TIME · 大 PR 时代</title>
+  <desc id="desc">读懂论文，核实链接，写好文案。中文科研宣传与后续进展写作 skill。</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1280" height="440" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="440" fill="#142c29"/>
+    <circle cx="1220" cy="38" r="224" fill="#cdeb8c"/>
+    <circle cx="1220" cy="38" r="175" fill="none" stroke="#142c29" stroke-width="1.5" opacity=".25"/>
+    <circle cx="1220" cy="38" r="125" fill="none" stroke="#142c29" stroke-width="1.5" opacity=".25"/>
+    <path d="M996 38h284M1220 0v262" stroke="#142c29" stroke-width="1.5" opacity=".25"/>
+    <rect x="56" y="42" width="8" height="8" rx="2" fill="#cdeb8c"/>
+    <text x="78" y="53" fill="#cdeb8c" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="3">A SKILL FOR RESEARCH STORIES</text>
+    <text x="52" y="175" fill="#faf8ef" font-family="Arial, Helvetica, sans-serif" font-size="100" font-weight="900" letter-spacing="-4">BIG-PR-TIME</text>
+    <text x="58" y="252" fill="#faf8ef" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="50" font-weight="600" letter-spacing="5">大 PR 时代</text>
+    <text x="60" y="310" fill="#b5c9c0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23">读懂论文</text>
+    <text x="174" y="310" fill="#67827a" font-family="Arial, sans-serif" font-size="23">/</text>
+    <text x="200" y="310" fill="#b5c9c0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23">核实链接</text>
+    <text x="314" y="310" fill="#67827a" font-family="Arial, sans-serif" font-size="23">/</text>
+    <text x="340" y="310" fill="#b5c9c0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23">写好文案</text>
+    <path d="M58 348h1164" stroke="#3a5148"/>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2">
+      <text x="60" y="392" fill="#cdeb8c">PAPER → POST</text>
+      <text x="274" y="392" fill="#b5c9c0">05 WRITING STYLES</text>
+      <text x="546" y="392" fill="#b5c9c0">NEW WORK + UPDATES</text>
+      <text x="1133" y="392" fill="#cdeb8c">中文 PR</text>
+    </g>
+    <path d="M1046 270h120m-35-35 35 35-35 35" fill="none" stroke="#cdeb8c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
